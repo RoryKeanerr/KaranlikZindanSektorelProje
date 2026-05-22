@@ -1,0 +1,1005 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\Tower Defense\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|c:\\users\\user\\desktop\\tower defense\\assets\\scripts\\managers\\achievementmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\achievementmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\scripts\\managers\\currencysystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\currencysystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\scripts\\managers\\damagetextmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\damagetextmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\scripts\\managers\\levelmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\levelmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\scripts\\managers\\turretshopmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\turretshopmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\scripts\\managers\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\scripts\\node\\node.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\node\\node.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\scripts\\projectiles\\machineprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\projectiles\\machineprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\scripts\\projectiles\\projectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\projectiles\\projectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\scripts\\spawner\\spawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\spawner\\spawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\scripts\\turretshop\\turretcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\turretshop\\turretcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\scripts\\turretshop\\turretsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\turretshop\\turretsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFF8AE63-F7F2-83C9-1380-7E3FCC5D28D1}|Assembly-CSharp-Editor.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\scripts\\waypoint\\editor\\waypointeditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFF8AE63-F7F2-83C9-1380-7E3FCC5D28D1}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\scripts\\waypoint\\editor\\waypointeditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\scripts\\waypoint\\waypoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\waypoint\\waypoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\scripts\\extras\\damagetext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\extras\\damagetext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\scripts\\extras\\objectpooler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\extras\\objectpooler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\scripts\\extras\\singleton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\extras\\singleton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\scripts\\enemy\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\scripts\\enemy\\enemyhealthcontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\enemyhealthcontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\scripts\\enemy\\enemyfx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\enemyfx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\textmesh pro\\sprites\\emojione attribution.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\textmesh pro\\sprites\\emojione attribution.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\textmesh pro\\shaders\\tmpro_properties.cginc||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\textmesh pro\\shaders\\tmpro_properties.cginc||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\textmesh pro\\shaders\\tmpro.cginc||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\textmesh pro\\shaders\\tmpro.cginc||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\textmesh pro\\shaders\\tmp_sprite.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\textmesh pro\\shaders\\tmp_sprite.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\textmesh pro\\shaders\\tmp_sdf-surface-mobile.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\textmesh pro\\shaders\\tmp_sdf-surface-mobile.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\textmesh pro\\shaders\\tmp_sdf-surface.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\textmesh pro\\shaders\\tmp_sdf-surface.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\textmesh pro\\shaders\\tmp_sdf-mobile ssd.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\textmesh pro\\shaders\\tmp_sdf-mobile ssd.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\textmesh pro\\shaders\\tmp_sdf-mobile overlay.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\textmesh pro\\shaders\\tmp_sdf-mobile overlay.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\textmesh pro\\shaders\\tmp_sdf-mobile masking.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\textmesh pro\\shaders\\tmp_sdf-mobile masking.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\textmesh pro\\shaders\\tmp_sdf-mobile.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\textmesh pro\\shaders\\tmp_sdf-mobile.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\textmesh pro\\shaders\\tmp_sdf ssd.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\textmesh pro\\shaders\\tmp_sdf ssd.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\textmesh pro\\shaders\\tmp_sdf overlay.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\textmesh pro\\shaders\\tmp_sdf overlay.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\textmesh pro\\shaders\\tmp_sdf.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\textmesh pro\\shaders\\tmp_sdf.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\textmesh pro\\shaders\\tmp_bitmap-mobile.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\textmesh pro\\shaders\\tmp_bitmap-mobile.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\textmesh pro\\shaders\\tmp_bitmap-custom-atlas.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\textmesh pro\\shaders\\tmp_bitmap-custom-atlas.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\textmesh pro\\shaders\\tmp_bitmap.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\textmesh pro\\shaders\\tmp_bitmap.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\textmesh pro\\shaders\\tmpro_surface.cginc||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\textmesh pro\\shaders\\tmpro_surface.cginc||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FDA746E-84C7-60F6-F724-78391D307E89}|Unity.2D.Tilemap.Extras.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\2d-extras-master\\runtime\\unity.2d.tilemap.extras.asmdef||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{7FDA746E-84C7-60F6-F724-78391D307E89}|Unity.2D.Tilemap.Extras.csproj|solutionrelative:assets\\2d-extras-master\\runtime\\unity.2d.tilemap.extras.asmdef||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FDA746E-84C7-60F6-F724-78391D307E89}|Unity.2D.Tilemap.Extras.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\2d-extras-master\\runtime\\brushes\\tintedtilemap.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{7FDA746E-84C7-60F6-F724-78391D307E89}|Unity.2D.Tilemap.Extras.csproj|solutionrelative:assets\\2d-extras-master\\runtime\\brushes\\tintedtilemap.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B14A486-3153-0FBC-0B25-4D08BDAA9BF0}|Unity.2D.Tilemap.Extras.Placeholder.EditorTests.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\2d-extras-master\\tests\\editor\\unity.2d.tilemap.extras.editortests.asmdef||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{3B14A486-3153-0FBC-0B25-4D08BDAA9BF0}|Unity.2D.Tilemap.Extras.Placeholder.EditorTests.csproj|solutionrelative:assets\\2d-extras-master\\tests\\editor\\unity.2d.tilemap.extras.editortests.asmdef||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B14A486-3153-0FBC-0B25-4D08BDAA9BF0}|Unity.2D.Tilemap.Extras.Placeholder.EditorTests.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\2d-extras-master\\tests\\editor\\placeholdertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B14A486-3153-0FBC-0B25-4D08BDAA9BF0}|Unity.2D.Tilemap.Extras.Placeholder.EditorTests.csproj|solutionrelative:assets\\2d-extras-master\\tests\\editor\\placeholdertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FDA746E-84C7-60F6-F724-78391D307E89}|Unity.2D.Tilemap.Extras.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\2d-extras-master\\runtime\\tiles\\animatedtile\\animatedtile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FDA746E-84C7-60F6-F724-78391D307E89}|Unity.2D.Tilemap.Extras.csproj|solutionrelative:assets\\2d-extras-master\\runtime\\tiles\\animatedtile\\animatedtile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FDA746E-84C7-60F6-F724-78391D307E89}|Unity.2D.Tilemap.Extras.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\2d-extras-master\\runtime\\tiles\\isometricruletile\\isometricruletile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FDA746E-84C7-60F6-F724-78391D307E89}|Unity.2D.Tilemap.Extras.csproj|solutionrelative:assets\\2d-extras-master\\runtime\\tiles\\isometricruletile\\isometricruletile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FDA746E-84C7-60F6-F724-78391D307E89}|Unity.2D.Tilemap.Extras.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\2d-extras-master\\runtime\\tiles\\pipelinetile\\pipelinetile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FDA746E-84C7-60F6-F724-78391D307E89}|Unity.2D.Tilemap.Extras.csproj|solutionrelative:assets\\2d-extras-master\\runtime\\tiles\\pipelinetile\\pipelinetile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FDA746E-84C7-60F6-F724-78391D307E89}|Unity.2D.Tilemap.Extras.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\2d-extras-master\\runtime\\tiles\\randomtile\\randomtile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FDA746E-84C7-60F6-F724-78391D307E89}|Unity.2D.Tilemap.Extras.csproj|solutionrelative:assets\\2d-extras-master\\runtime\\tiles\\randomtile\\randomtile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FDA746E-84C7-60F6-F724-78391D307E89}|Unity.2D.Tilemap.Extras.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\2d-extras-master\\runtime\\tiles\\ruleoverridetile\\ruleoverridetile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FDA746E-84C7-60F6-F724-78391D307E89}|Unity.2D.Tilemap.Extras.csproj|solutionrelative:assets\\2d-extras-master\\runtime\\tiles\\ruleoverridetile\\ruleoverridetile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FDA746E-84C7-60F6-F724-78391D307E89}|Unity.2D.Tilemap.Extras.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\2d-extras-master\\runtime\\tiles\\ruleoverridetile\\advancedruleoverridetile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FDA746E-84C7-60F6-F724-78391D307E89}|Unity.2D.Tilemap.Extras.csproj|solutionrelative:assets\\2d-extras-master\\runtime\\tiles\\ruleoverridetile\\advancedruleoverridetile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FDA746E-84C7-60F6-F724-78391D307E89}|Unity.2D.Tilemap.Extras.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\2d-extras-master\\runtime\\tiles\\ruletile\\ruletile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FDA746E-84C7-60F6-F724-78391D307E89}|Unity.2D.Tilemap.Extras.csproj|solutionrelative:assets\\2d-extras-master\\runtime\\tiles\\ruletile\\ruletile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FDA746E-84C7-60F6-F724-78391D307E89}|Unity.2D.Tilemap.Extras.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\2d-extras-master\\runtime\\tiles\\terraintile\\terraintile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FDA746E-84C7-60F6-F724-78391D307E89}|Unity.2D.Tilemap.Extras.csproj|solutionrelative:assets\\2d-extras-master\\runtime\\tiles\\terraintile\\terraintile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FDA746E-84C7-60F6-F724-78391D307E89}|Unity.2D.Tilemap.Extras.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\2d-extras-master\\runtime\\tiles\\weightedrandomtile\\weightedrandomtile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FDA746E-84C7-60F6-F724-78391D307E89}|Unity.2D.Tilemap.Extras.csproj|solutionrelative:assets\\2d-extras-master\\runtime\\tiles\\weightedrandomtile\\weightedrandomtile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FDA746E-84C7-60F6-F724-78391D307E89}|Unity.2D.Tilemap.Extras.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\2d-extras-master\\runtime\\gridinformation\\gridinformation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FDA746E-84C7-60F6-F724-78391D307E89}|Unity.2D.Tilemap.Extras.csproj|solutionrelative:assets\\2d-extras-master\\runtime\\gridinformation\\gridinformation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FDA746E-84C7-60F6-F724-78391D307E89}|Unity.2D.Tilemap.Extras.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\2d-extras-master\\runtime\\brushes\\tinttexturegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FDA746E-84C7-60F6-F724-78391D307E89}|Unity.2D.Tilemap.Extras.csproj|solutionrelative:assets\\2d-extras-master\\runtime\\brushes\\tinttexturegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\scripts\\achievement\\achievement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\achievement\\achievement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\scripts\\achievement\\achievementcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\achievement\\achievementcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\scripts\\enemy\\enemyanimations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\enemyanimations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\scripts\\enemy\\enemyhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\enemyhealth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\scripts\\turrets\\machineturretprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\turrets\\machineturretprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\scripts\\turrets\\tankturretprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\turrets\\tankturretprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\scripts\\turrets\\turret.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\turrets\\turret.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\scripts\\turrets\\turretprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\turrets\\turretprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|C:\\Users\\User\\Desktop\\Tower Defense\\assets\\scripts\\turrets\\turretupgrade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689D9C60-2577-4B28-C05E-EFF5B7059F6B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\turrets\\turretupgrade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 45,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "WaypointEditor.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Waypoint\\Editor\\WaypointEditor.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Waypoint\\Editor\\WaypointEditor.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Waypoint\\Editor\\WaypointEditor.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Waypoint\\Editor\\WaypointEditor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T16:17:20.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EmojiOne Attribution.txt",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Sprites\\EmojiOne Attribution.txt",
+              "RelativeDocumentMoniker": "Assets\\TextMesh Pro\\Sprites\\EmojiOne Attribution.txt",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Sprites\\EmojiOne Attribution.txt",
+              "RelativeToolTip": "Assets\\TextMesh Pro\\Sprites\\EmojiOne Attribution.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-05-22T16:05:34.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TMPro_Properties.cginc",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMPro_Properties.cginc",
+              "RelativeDocumentMoniker": "Assets\\TextMesh Pro\\Shaders\\TMPro_Properties.cginc",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMPro_Properties.cginc",
+              "RelativeToolTip": "Assets\\TextMesh Pro\\Shaders\\TMPro_Properties.cginc",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2026-05-22T16:05:16.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TMPro.cginc",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMPro.cginc",
+              "RelativeDocumentMoniker": "Assets\\TextMesh Pro\\Shaders\\TMPro.cginc",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMPro.cginc",
+              "RelativeToolTip": "Assets\\TextMesh Pro\\Shaders\\TMPro.cginc",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2026-05-22T16:05:00.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TMP_Sprite.shader",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMP_Sprite.shader",
+              "RelativeDocumentMoniker": "Assets\\TextMesh Pro\\Shaders\\TMP_Sprite.shader",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMP_Sprite.shader",
+              "RelativeToolTip": "Assets\\TextMesh Pro\\Shaders\\TMP_Sprite.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2026-05-22T16:04:55.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TMP_SDF-Surface-Mobile.shader",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Surface-Mobile.shader",
+              "RelativeDocumentMoniker": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Surface-Mobile.shader",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Surface-Mobile.shader",
+              "RelativeToolTip": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Surface-Mobile.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2026-05-22T16:04:51.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "TMP_SDF-Surface.shader",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Surface.shader",
+              "RelativeDocumentMoniker": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Surface.shader",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Surface.shader",
+              "RelativeToolTip": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Surface.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2026-05-22T16:04:47.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "TMP_SDF-Mobile SSD.shader",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile SSD.shader",
+              "RelativeDocumentMoniker": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile SSD.shader",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile SSD.shader",
+              "RelativeToolTip": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile SSD.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2026-05-22T16:04:41.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "TMP_SDF-Mobile Overlay.shader",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile Overlay.shader",
+              "RelativeDocumentMoniker": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile Overlay.shader",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile Overlay.shader",
+              "RelativeToolTip": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile Overlay.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2026-05-22T16:04:35.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TMP_SDF-Mobile Masking.shader",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile Masking.shader",
+              "RelativeDocumentMoniker": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile Masking.shader",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile Masking.shader",
+              "RelativeToolTip": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile Masking.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2026-05-22T16:04:29.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "TMP_SDF-Mobile.shader",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile.shader",
+              "RelativeDocumentMoniker": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile.shader",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile.shader",
+              "RelativeToolTip": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF-Mobile.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2026-05-22T16:04:23.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "TMP_SDF SSD.shader",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMP_SDF SSD.shader",
+              "RelativeDocumentMoniker": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF SSD.shader",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMP_SDF SSD.shader",
+              "RelativeToolTip": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF SSD.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2026-05-22T16:04:16.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "TMP_SDF Overlay.shader",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMP_SDF Overlay.shader",
+              "RelativeDocumentMoniker": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF Overlay.shader",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMP_SDF Overlay.shader",
+              "RelativeToolTip": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF Overlay.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2026-05-22T16:04:10.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "TMP_SDF.shader",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMP_SDF.shader",
+              "RelativeDocumentMoniker": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF.shader",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMP_SDF.shader",
+              "RelativeToolTip": "Assets\\TextMesh Pro\\Shaders\\TMP_SDF.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2026-05-22T16:04:03.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "TMP_Bitmap-Mobile.shader",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMP_Bitmap-Mobile.shader",
+              "RelativeDocumentMoniker": "Assets\\TextMesh Pro\\Shaders\\TMP_Bitmap-Mobile.shader",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMP_Bitmap-Mobile.shader",
+              "RelativeToolTip": "Assets\\TextMesh Pro\\Shaders\\TMP_Bitmap-Mobile.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2026-05-22T16:03:57.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "TMP_Bitmap-Custom-Atlas.shader",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMP_Bitmap-Custom-Atlas.shader",
+              "RelativeDocumentMoniker": "Assets\\TextMesh Pro\\Shaders\\TMP_Bitmap-Custom-Atlas.shader",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMP_Bitmap-Custom-Atlas.shader",
+              "RelativeToolTip": "Assets\\TextMesh Pro\\Shaders\\TMP_Bitmap-Custom-Atlas.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2026-05-22T16:03:50.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "TMP_Bitmap.shader",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMP_Bitmap.shader",
+              "RelativeDocumentMoniker": "Assets\\TextMesh Pro\\Shaders\\TMP_Bitmap.shader",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMP_Bitmap.shader",
+              "RelativeToolTip": "Assets\\TextMesh Pro\\Shaders\\TMP_Bitmap.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2026-05-22T16:03:40.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "TMPro_Surface.cginc",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMPro_Surface.cginc",
+              "RelativeDocumentMoniker": "Assets\\TextMesh Pro\\Shaders\\TMPro_Surface.cginc",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\TextMesh Pro\\Shaders\\TMPro_Surface.cginc",
+              "RelativeToolTip": "Assets\\TextMesh Pro\\Shaders\\TMPro_Surface.cginc",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2026-05-22T16:03:18.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "TintedTilemap.shader",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\2d-extras-master\\Runtime\\Brushes\\TintedTilemap.shader",
+              "RelativeDocumentMoniker": "Assets\\2d-extras-master\\Runtime\\Brushes\\TintedTilemap.shader",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\2d-extras-master\\Runtime\\Brushes\\TintedTilemap.shader",
+              "RelativeToolTip": "Assets\\2d-extras-master\\Runtime\\Brushes\\TintedTilemap.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2026-05-22T16:01:12.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Unity.2D.Tilemap.Extras.EditorTests.asmdef",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\2d-extras-master\\Tests\\Editor\\Unity.2D.Tilemap.Extras.EditorTests.asmdef",
+              "RelativeDocumentMoniker": "Assets\\2d-extras-master\\Tests\\Editor\\Unity.2D.Tilemap.Extras.EditorTests.asmdef",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\2d-extras-master\\Tests\\Editor\\Unity.2D.Tilemap.Extras.EditorTests.asmdef",
+              "RelativeToolTip": "Assets\\2d-extras-master\\Tests\\Editor\\Unity.2D.Tilemap.Extras.EditorTests.asmdef",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001874|",
+              "WhenOpened": "2026-05-22T16:00:40.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Unity.2D.Tilemap.Extras.asmdef",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\2d-extras-master\\Runtime\\Unity.2D.Tilemap.Extras.asmdef",
+              "RelativeDocumentMoniker": "Assets\\2d-extras-master\\Runtime\\Unity.2D.Tilemap.Extras.asmdef",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\2d-extras-master\\Runtime\\Unity.2D.Tilemap.Extras.asmdef",
+              "RelativeToolTip": "Assets\\2d-extras-master\\Runtime\\Unity.2D.Tilemap.Extras.asmdef",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001874|",
+              "WhenOpened": "2026-05-22T16:00:17.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "AnimatedTile.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\2d-extras-master\\Runtime\\Tiles\\AnimatedTile\\AnimatedTile.cs",
+              "RelativeDocumentMoniker": "Assets\\2d-extras-master\\Runtime\\Tiles\\AnimatedTile\\AnimatedTile.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\2d-extras-master\\Runtime\\Tiles\\AnimatedTile\\AnimatedTile.cs",
+              "RelativeToolTip": "Assets\\2d-extras-master\\Runtime\\Tiles\\AnimatedTile\\AnimatedTile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:59:59.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IsometricRuleTile.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\2d-extras-master\\Runtime\\Tiles\\IsometricRuleTile\\IsometricRuleTile.cs",
+              "RelativeDocumentMoniker": "Assets\\2d-extras-master\\Runtime\\Tiles\\IsometricRuleTile\\IsometricRuleTile.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\2d-extras-master\\Runtime\\Tiles\\IsometricRuleTile\\IsometricRuleTile.cs",
+              "RelativeToolTip": "Assets\\2d-extras-master\\Runtime\\Tiles\\IsometricRuleTile\\IsometricRuleTile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:59:47.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "PipelineTile.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\2d-extras-master\\Runtime\\Tiles\\PipelineTile\\PipelineTile.cs",
+              "RelativeDocumentMoniker": "Assets\\2d-extras-master\\Runtime\\Tiles\\PipelineTile\\PipelineTile.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\2d-extras-master\\Runtime\\Tiles\\PipelineTile\\PipelineTile.cs",
+              "RelativeToolTip": "Assets\\2d-extras-master\\Runtime\\Tiles\\PipelineTile\\PipelineTile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:59:31.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "RandomTile.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\2d-extras-master\\Runtime\\Tiles\\RandomTile\\RandomTile.cs",
+              "RelativeDocumentMoniker": "Assets\\2d-extras-master\\Runtime\\Tiles\\RandomTile\\RandomTile.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\2d-extras-master\\Runtime\\Tiles\\RandomTile\\RandomTile.cs",
+              "RelativeToolTip": "Assets\\2d-extras-master\\Runtime\\Tiles\\RandomTile\\RandomTile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:59:20.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "AdvancedRuleOverrideTile.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\2d-extras-master\\Runtime\\Tiles\\RuleOverrideTile\\AdvancedRuleOverrideTile.cs",
+              "RelativeDocumentMoniker": "Assets\\2d-extras-master\\Runtime\\Tiles\\RuleOverrideTile\\AdvancedRuleOverrideTile.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\2d-extras-master\\Runtime\\Tiles\\RuleOverrideTile\\AdvancedRuleOverrideTile.cs",
+              "RelativeToolTip": "Assets\\2d-extras-master\\Runtime\\Tiles\\RuleOverrideTile\\AdvancedRuleOverrideTile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:58:36.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "RuleOverrideTile.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\2d-extras-master\\Runtime\\Tiles\\RuleOverrideTile\\RuleOverrideTile.cs",
+              "RelativeDocumentMoniker": "Assets\\2d-extras-master\\Runtime\\Tiles\\RuleOverrideTile\\RuleOverrideTile.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\2d-extras-master\\Runtime\\Tiles\\RuleOverrideTile\\RuleOverrideTile.cs",
+              "RelativeToolTip": "Assets\\2d-extras-master\\Runtime\\Tiles\\RuleOverrideTile\\RuleOverrideTile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:58:27.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "RuleTile.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\2d-extras-master\\Runtime\\Tiles\\RuleTile\\RuleTile.cs",
+              "RelativeDocumentMoniker": "Assets\\2d-extras-master\\Runtime\\Tiles\\RuleTile\\RuleTile.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\2d-extras-master\\Runtime\\Tiles\\RuleTile\\RuleTile.cs",
+              "RelativeToolTip": "Assets\\2d-extras-master\\Runtime\\Tiles\\RuleTile\\RuleTile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:58:11.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "TerrainTile.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\2d-extras-master\\Runtime\\Tiles\\TerrainTile\\TerrainTile.cs",
+              "RelativeDocumentMoniker": "Assets\\2d-extras-master\\Runtime\\Tiles\\TerrainTile\\TerrainTile.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\2d-extras-master\\Runtime\\Tiles\\TerrainTile\\TerrainTile.cs",
+              "RelativeToolTip": "Assets\\2d-extras-master\\Runtime\\Tiles\\TerrainTile\\TerrainTile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:57:25.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "WeightedRandomTile.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\2d-extras-master\\Runtime\\Tiles\\WeightedRandomTile\\WeightedRandomTile.cs",
+              "RelativeDocumentMoniker": "Assets\\2d-extras-master\\Runtime\\Tiles\\WeightedRandomTile\\WeightedRandomTile.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\2d-extras-master\\Runtime\\Tiles\\WeightedRandomTile\\WeightedRandomTile.cs",
+              "RelativeToolTip": "Assets\\2d-extras-master\\Runtime\\Tiles\\WeightedRandomTile\\WeightedRandomTile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:57:03.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "GridInformation.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\2d-extras-master\\Runtime\\GridInformation\\GridInformation.cs",
+              "RelativeDocumentMoniker": "Assets\\2d-extras-master\\Runtime\\GridInformation\\GridInformation.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\2d-extras-master\\Runtime\\GridInformation\\GridInformation.cs",
+              "RelativeToolTip": "Assets\\2d-extras-master\\Runtime\\GridInformation\\GridInformation.cs",
+              "ViewState": "AgIAAH4BAAAAAAAAAAAzwIIBAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:56:11.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "TintTextureGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\2d-extras-master\\Runtime\\Brushes\\TintTextureGenerator.cs",
+              "RelativeDocumentMoniker": "Assets\\2d-extras-master\\Runtime\\Brushes\\TintTextureGenerator.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\2d-extras-master\\Runtime\\Brushes\\TintTextureGenerator.cs",
+              "RelativeToolTip": "Assets\\2d-extras-master\\Runtime\\Brushes\\TintTextureGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:55:16.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "PlaceholderTests.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\2d-extras-master\\Tests\\Editor\\PlaceholderTests.cs",
+              "RelativeDocumentMoniker": "Assets\\2d-extras-master\\Tests\\Editor\\PlaceholderTests.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\2d-extras-master\\Tests\\Editor\\PlaceholderTests.cs",
+              "RelativeToolTip": "Assets\\2d-extras-master\\Tests\\Editor\\PlaceholderTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T15:54:23.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Achievement.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Achievement\\Achievement.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Achievement\\Achievement.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Achievement\\Achievement.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Achievement\\Achievement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:32:07.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "AchievementCard.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Achievement\\AchievementCard.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Achievement\\AchievementCard.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Achievement\\AchievementCard.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Achievement\\AchievementCard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:32:01.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Enemy.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Enemy\\Enemy.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\Enemy.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Enemy\\Enemy.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\Enemy.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAmwBMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:31:28.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "EnemyAnimations.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Enemy\\EnemyAnimations.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\EnemyAnimations.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Enemy\\EnemyAnimations.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\EnemyAnimations.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAA0wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:31:23.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EnemyFX.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Enemy\\EnemyFX.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\EnemyFX.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Enemy\\EnemyFX.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\EnemyFX.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:31:18.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "EnemyHealth.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Enemy\\EnemyHealth.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\EnemyHealth.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Enemy\\EnemyHealth.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\EnemyHealth.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:31:13.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EnemyHealthContainer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Enemy\\EnemyHealthContainer.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\EnemyHealthContainer.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Enemy\\EnemyHealthContainer.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\EnemyHealthContainer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:31:10.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DamageText.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Extras\\DamageText.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Extras\\DamageText.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Extras\\DamageText.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Extras\\DamageText.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:31:04.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ObjectPooler.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Extras\\ObjectPooler.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Extras\\ObjectPooler.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Extras\\ObjectPooler.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Extras\\ObjectPooler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:30:58.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Singleton.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Extras\\Singleton.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Extras\\Singleton.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Extras\\Singleton.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Extras\\Singleton.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:30:42.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AchievementManager.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Managers\\AchievementManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\AchievementManager.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Managers\\AchievementManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Managers\\AchievementManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:30:33.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CurrencySystem.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Managers\\CurrencySystem.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\CurrencySystem.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Managers\\CurrencySystem.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Managers\\CurrencySystem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:30:27.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DamageTextManager.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Managers\\DamageTextManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\DamageTextManager.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Managers\\DamageTextManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Managers\\DamageTextManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:30:19.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LevelManager.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Managers\\LevelManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\LevelManager.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Managers\\LevelManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Managers\\LevelManager.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:30:15.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TurretShopManager.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Managers\\TurretShopManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\TurretShopManager.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Managers\\TurretShopManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Managers\\TurretShopManager.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAA9wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:30:10.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UIManager.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Managers\\UIManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\UIManager.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Managers\\UIManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Managers\\UIManager.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:30:05.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Node.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Node\\Node.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Node\\Node.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Node\\Node.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Node\\Node.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:29:45.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MachineProjectile.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Projectiles\\MachineProjectile.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Projectiles\\MachineProjectile.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Projectiles\\MachineProjectile.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Projectiles\\MachineProjectile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:29:39.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Projectile.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Projectiles\\Projectile.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Projectiles\\Projectile.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Projectiles\\Projectile.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Projectiles\\Projectile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:29:34.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Spawner.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Spawner\\Spawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Spawner\\Spawner.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Spawner\\Spawner.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Spawner\\Spawner.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwB4AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:29:17.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "MachineTurretProjectile.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Turrets\\MachineTurretProjectile.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Turrets\\MachineTurretProjectile.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Turrets\\MachineTurretProjectile.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Turrets\\MachineTurretProjectile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:29:01.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "TankTurretProjectile.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Turrets\\TankTurretProjectile.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Turrets\\TankTurretProjectile.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Turrets\\TankTurretProjectile.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Turrets\\TankTurretProjectile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:28:52.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Turret.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Turrets\\Turret.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Turrets\\Turret.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Turrets\\Turret.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Turrets\\Turret.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:28:46.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "TurretProjectile.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Turrets\\TurretProjectile.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Turrets\\TurretProjectile.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Turrets\\TurretProjectile.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Turrets\\TurretProjectile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:28:41.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "TurretUpgrade.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Turrets\\TurretUpgrade.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Turrets\\TurretUpgrade.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Turrets\\TurretUpgrade.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Turrets\\TurretUpgrade.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:28:35.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Waypoint.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Waypoint\\Waypoint.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Waypoint\\Waypoint.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Waypoint\\Waypoint.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Waypoint\\Waypoint.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:27:33.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TurretCard.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Turretshop\\TurretCard.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Turretshop\\TurretCard.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Turretshop\\TurretCard.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Turretshop\\TurretCard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:27:19.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TurretSettings.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Turretshop\\TurretSettings.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Turretshop\\TurretSettings.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Tower Defense\\Assets\\Scripts\\Turretshop\\TurretSettings.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Turretshop\\TurretSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T14:27:12.563Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
